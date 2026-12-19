@@ -1,0 +1,6 @@
+{
+  "name": "EWPS Band 2027 Roster",
+  "description": "View band member names across TB27, IB27, and SB27 from the shared Google Drive Master List 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
